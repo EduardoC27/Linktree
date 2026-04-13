@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link na Bio - Premium Dark</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050505;
+        }
+
+        .bg-glow {
+            position: absolute;
+            top: -150px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            max-width: 600px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(249, 115, 22, 0.15) 0%, rgba(249, 115, 22, 0) 70%);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .profile-border {
+            position: relative;
+            padding: 4px;
+            background: linear-gradient(45deg, #f97316, #fbbf24, #444);
+            background-size: 200% 200%;
+            animation: gradient-animation 4s ease infinite;
+        }
+
+        @keyframes gradient-animation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(249, 115, 22, 0.4);
+            transform: translateY(-2px) scale(1.01);
+        }
+    </style>
+</head>
+<body class="text-gray-100 min-h-screen flex justify-center items-start py-12 px-4">
+
+    <div class="bg-glow"></div>
+
+    <main class="w-full max-w-md z-10">
+        
+        <section class="flex flex-col items-center text-center mb-10">
+            <div class="profile-border rounded-full mb-4">
+                <img src="img/foto perfil.jpg" alt="Foto de Perfil" class="w-28 h-28 rounded-full border-4 border-[#050505] object-cover">
+            </div>
+            <h1 class="text-2xl font-bold tracking-tight">Alice Bianchi🍑</h1>
+            <p class="text-orange-500 font-medium text-sm mt-1 uppercase tracking-widest">+</p>
+        </section>
+
+        <div class="space-y-4">
+            
+            <a href="https://t.me/+_c5wIVIvl1BhMTdh" target="_blank" class="glass-card flex items-center p-4 rounded-2xl group">
+                <div class="flex-1 pr-4">
+                    <h3 class="text-lg font-semibold group-hover:text-orange-400 transition-colors">Grupo previas</h3>
+                    <p class="text-gray-400 text-xs mt-1 leading-relaxed">Vem me ver🔞🔥</p>
+                    <div class="flex items-center mt-3 text-orange-500 text-xs font-bold uppercase tracking-tighter">
+                        Acessar Agora
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3 ml-1 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="w-24 h-24 flex-shrink-0">
+                    <img src="img/Telegram-Logo.png" alt="Thumbnail" class="w-full h-full object-cover rounded-xl border border-white/5">
+                </div>
+            </a>
+
+            <a href="https://pay.kirvano.com/3db52f27-24b1-40c3-a9d1-735c89956758" target="_blank" class="glass-card flex items-center p-4 rounded-2xl group">
+                <div class="flex-1 pr-4">
+                    <h3 class="text-lg font-semibold group-hover:text-orange-400 transition-colors">PACK VIP🔥</h3>
+                    <p class="text-gray-400 text-xs mt-1 leading-relaxed">Clique e descubra meu mundo🔥😈</p>
+                    <div class="flex items-center mt-3 text-orange-500 text-xs font-bold uppercase tracking-tighter">
+                        Acessar Agora
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3 ml-1 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="w-24 h-24 flex-shrink-0">
+                    <img src="img/neve.png" alt="Thumbnail" class="w-full h-full object-cover rounded-xl border border-white/5">
+                </div>
+            </a>
+
+            <a href="https://www.tiktok.com/@alicee.bianchi?_r=1&_t=ZS-95VeCadS7OM" target="_blank" class="glass-card flex items-center p-4 rounded-2xl group">
+                <div class="flex-1 pr-4">
+                    <h3 class="text-lg font-semibold group-hover:text-orange-400 transition-colors">Tik Tok</h3>
+                    <p class="text-gray-400 text-xs mt-1 leading-relaxed">Me siga no tiktok amor!😏</p>
+                    <div class="flex items-center mt-3 text-orange-500 text-xs font-bold uppercase tracking-tighter">
+                        Acessar agora
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3 ml-1 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="w-24 h-24 flex-shrink-0">
+                    <img src="img/tiktok.avif" alt="Thumbnail" class="w-full h-full object-cover rounded-xl border border-white/5">
+                </div>
+            </a>
+
+        </div>
+
+    </main>
+</body>
+</html>
